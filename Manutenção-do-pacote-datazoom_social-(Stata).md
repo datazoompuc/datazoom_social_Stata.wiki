@@ -32,7 +32,7 @@ O arquivo `dict.dta` consolida todas as informações de cada dicionário. Ele �
 
 Abrindo o arquivo no Stata ou no R é possível visualizar seu conteúdo, que é basicamente um data frame com 2 colunas, uma referente ao dicionário, e outra referente a uma variável daquele dicionário, para todos os dicionários do pacote.
 
-Esse arquivo é atualizado automaticamente pela função [atualizacao_dict.do](https://github.com/datazoompuc/datazoom_social_Stata/blob/main/atualizacao_dict.do), no Stata. Essa função não exige parâmetros do usuário e deve ser executada quando os dicionários individuais já estiverem atualizados e nas suas respectivas pastas.
+Esse arquivo é atualizado automaticamente pela função [atualizacao_dict.do](https://github.com/datazoompuc/datazoom_social_Stata/blob/main/atualizacao_dict.do), no Stata. Essa função deve ser executada quando os dicionários individuais já estiverem atualizados e nas suas respectivas pastas. Quando a função for chamada, ela vai pedir o caminho local até o diretório do pacote `datazoom_social`, que deve ser colocado sem aspas e com barras duplas ou invertidas. Depois, vai ter uma tela azul com pedido de confirmação, que deve ser aceito com um S
 
 
 
@@ -43,4 +43,4 @@ Para testar os novos dicionários em sua branch antes de fazer o merge para a ma
 Para outras alterações, como na caixa de diálogo ou em arquivos de ajuda (help) faça o mesmo procedimento, identificando a pasta correta a ser usada pela ordem alfabética.
 
 
-<!-- Possibilidade de incremento na página: explicação sobre dicionários de visitas e trimestrais das divulgações anuais -->
+<!-- Possibilidade de incremento da página: explicação sobre dicionários de visitas e trimestrais das divulgações anuais -->
