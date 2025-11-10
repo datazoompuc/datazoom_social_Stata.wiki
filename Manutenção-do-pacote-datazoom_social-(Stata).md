@@ -1,5 +1,3 @@
-# Manutenção do pacote `datazoom_social` (Stata)
-
 Esta página descreve os principais procedimentos de **manutenção e atualização** de dicionários para a PNADC Anual do pacote `datazoom_social` no **Stata**. 
 
 O objetivo é **facilitar a continuidade do projeto**, documentando os processos técnicos que envolvem a criação e atualização de **dicionários de variáveis**, bem como suas particularidades para diferentes **anos, suplementos e visitas**.
