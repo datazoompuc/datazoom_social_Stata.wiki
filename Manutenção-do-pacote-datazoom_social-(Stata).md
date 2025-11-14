@@ -16,9 +16,16 @@ Os dicionários são disponibilizados na [página oficial do IBGE](https://www.i
 
 Na execução da função, são dadas as opções de fornecer o arquivo txt diretamente ou o link de download. Por questões de codificação (encoding), recomenda-se fornecer o link de download.
 
-Para a atualização da versão em inglês, é preciso usar uma ferramenta chamada DeepL. Hoje, é necessário criar uma conta no site para ter direito a gerar uma API que vai ser passada como parâmetro da função (há planos gratuitos).
-
 Após a geração do dicionário, ele deve ser salvo em duas pasta dct: a geral e a da própria função, substituindo o dicionário antigo, se for o caso.
+
+
+#### 1.1.1 Criação de dicionários em inglês
+
+Para a atualização da versão em inglês, a função auto_dict usa uma ferramenta chamada DeepL. No momento em que esse manual é escrito, é necessário criar uma conta no site para ter direito a gerar uma API, que deve ser passada como parâmetro da função (há planos gratuitos disponíveis).
+
+Essa ferramenta usa uma IA LLM para fazer a tradução, e por isso ela pode apresentar erros ou inconsistências na versão final. Uma inconsistência comum é alternar a tradução de "Peso REPLICADO" para "Weight REPLICATED" e "REPLICATED weight" no mesmo dct, ficando com dois nomes em inglês para a mesma coisa em português. Para manter a uniformidade, "Weight REPLICATED" ficou como padrão, e é necessário substituir os "REPLICATED weight" por "Weight REPLICATED" nos arquivos gerados ou atualizados. É relativamente fácil fazer essa substituição com a ferramenta de busca do RStudio ou usando um código em R, caso precise fazer com muitos arquivos de uma vez.
+
+Além disso, é importante verificar se não há outras inconsistências ou erros na tradução.
 
 Informações mais detalhadas sobre o uso da função são encontradas no próprio script `auto_dict.R`.
 
