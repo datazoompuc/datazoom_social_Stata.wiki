@@ -49,3 +49,14 @@ Para outras alterações, como na caixa de diálogo ou em arquivos de ajuda (hel
 
 
 <!-- Possibilidade de incremento da página: explicação sobre dicionários de visitas e trimestrais das divulgações anuais -->
+
+
+## 2. Atualização de arquivos auxiliares
+
+### 2.1 Guia de Suplementos da PNAD Contínua
+
+O documento do IBGE que informa sobre os suplementos disponíveis em cada visita e trimestre na PNADC Anual é o [Guia de Suplementos da PNADC](https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Anual/Microdados/PNADC_Pesquisas_Suplementares_Anuais_20251119.pdf). Esse arquivo é atualizado regularmente conforme novas atualizações de dados são lançadas.
+
+Na caixa de diálogo da função que lê a PNADC Anual (em inglês e português) temos um link direcionando para uma versão do Guia de Suplementos compatível com os suplementos que nossa função permite ler no momento. Essa versão do guia de suplementos compatível com o nosso código é guardada no GitHub e deve ser atualizada quando se adicionam novos suplementos.
+
+#### 2.1.1 Baseada nessa versão do guia de suplementos em português, lançada pelo IBGE, elaboramos uma tradução não oficial para o inglês, também armazenada no GitHub, e que é para onde o respectivo link na versão em inglês caixa de diálogo direciona. Essa versão em inglês deve ser atualizada juntamente com a versão em português do guia de suplementos. Sua edição é feita em LaTeX, a partir de um documento base que também está no GitHub.
