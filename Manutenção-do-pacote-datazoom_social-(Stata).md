@@ -6,8 +6,9 @@ O objetivo é **facilitar a continuidade do projeto**, documentando os processos
 
 ## 🗂️ 1. Criação, atualização, leitura e testes de dicionários
 
-Os **dicionários** mapeiam a posição, tipo e rótulo das variáveis nos microdados originais do IBGE, permitindo a importação e leitura automatizada no Stata. A criação dos dicionários em Stata é feita de maneira automatizada pela função `auto_dict.R` a partir dos dicionários divulgados pelo IBGE. Com os dicionários individuais de cada pesquisa atualizados, deve ser usada a função `atualizacao_dict.do`, em Stata, para atualizar automaticamente o arquivo `dict.dta`, que armazena todas as informações de dicionários e é usado diretamente pelo Stata para extrair os microdados das pesquisas.
+Os **dicionários** mapeiam a posição, tipo e rótulo das variáveis nos microdados originais do IBGE, permitindo a importação e leitura automatizada no Stata. A criação (e atualização) dos dicionários em Stata é feita de maneira automatizada pela função `auto_dict.R` a partir dos dicionários divulgados pelo IBGE. Com os dicionários individuais de cada pesquisa atualizados, deve ser usada a função `atualizacao_dict.do`, em Stata, para atualizar automaticamente o arquivo `dict.dta`, que armazena todas as informações de dicionários e é usado diretamente pelo Stata para extrair os microdados das pesquisas.
 
+Os dicionários devem ser criados ou atualizados sempre que saírem atualizações dos microdados do IBGE, que são divulgados no [site do órgão](https://www.ibge.gov.br/estatisticas/sociais/populacao/9173-pesquisa-nacional-por-amostra-de-domicilios-continua-trimestral.html?=&t=microdados) e podem ser acompanhadas pelo [Calendário de Divlugações do IBGE](https://www.ibge.gov.br/calendario-de-divulgacoes-novoportal.html)
 
 
 ### 1.1 Criação de dicionários via `auto_dict.R`
