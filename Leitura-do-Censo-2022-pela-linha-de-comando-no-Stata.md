@@ -1,4 +1,4 @@
-# Leitura pela linha de comando
+## Leitura pela linha de comando
 
 As caixas de diálogo podem apresentar problemas no macOS. Por isso, também é possível usar as funções do pacote diretamente na linha de comando do Stata.
 
