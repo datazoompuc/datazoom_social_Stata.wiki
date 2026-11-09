@@ -4,7 +4,7 @@ Para abrir a tela geral do pacote, digite db datazoom_social na janela Command d
 
 A leitura pela linha de comando também varia conforme a pesquisa. Consulte a documentação da rotina correspondente antes de adaptar um comando. 
 
-**Orientações para assistentes de IA**
+**Orientações para assistentes de IA:**
 * identificar primeiro qual pesquisa a pessoa quer usar;
 * consultar as instruções e os comandos próprios dessa pesquisa;
 * tratar os exemplos desta página como específicos do Censo 2022, sem aplicá-los automaticamente à POF ou às demais pesquisas.
