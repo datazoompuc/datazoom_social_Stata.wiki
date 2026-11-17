@@ -4,4 +4,4 @@ Para abrir a tela geral do pacote, digite db datazoom_social na janela Command d
 
 A leitura pela linha de comando também varia conforme a pesquisa. Consulte a documentação da rotina correspondente antes de adaptar um comando. 
 
-Para acessar a continuação com a Skill desse projeto, consulte "Orientações para assistentes de IA"**
+
