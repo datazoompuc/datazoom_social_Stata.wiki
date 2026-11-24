@@ -10,4 +10,8 @@ Para abrir a tela geral do pacote, digite db datazoom_social na janela Command d
 
 A leitura pela linha de comando também varia conforme a pesquisa. Consulte a documentação da rotina correspondente antes de adaptar um comando.
 
+Disponibilizamos uma skill para facilitar o uso do pacote.
+
+[SKILL.MD](https://github.com/user-attachments/files/35357893/SKILL.MD)
+
 [Leitura das pesquisas do Data Zoom pela linha de comando no Stata (arquivo Markdown)](https://github.com/user-attachments/files/35357783/leitura_linha_de_comando.md)
