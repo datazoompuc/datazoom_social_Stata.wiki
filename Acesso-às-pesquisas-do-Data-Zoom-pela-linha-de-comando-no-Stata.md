@@ -1,5 +1,7 @@
 
 
+
+
 O pacote Data Zoom reúne rotinas para diferentes pesquisas no Stata, como Censo, ECINF, PME, PNAD, PNAD Contínua, PNAD Covid, PNS e POF.
 
 
@@ -17,4 +19,4 @@ Para abrir a tela geral do pacote, digite db datazoom_social na janela Command d
 A leitura pela linha de comando também varia conforme a pesquisa. Consulte a documentação da rotina correspondente antes de adaptar um comando. 
 
 
-[Leitura das pesquisas do Data Zoom pela linha de comando no Stata (arquivo Markdown)](https://github.com/user-attachments/files/35356945/leitura_linha_de_comando.md)
+[Leitura das pesquisas do Data Zoom pela linha de comando no Stata (arquivo Markdown)](https://github.com/use[Leitura das pesquisas do Data Zoom pela linha de comando no Stata (arquivo Markdown)](https://github.com/user-attachments/files/35357542/leitura_linha_de_comando.md)
