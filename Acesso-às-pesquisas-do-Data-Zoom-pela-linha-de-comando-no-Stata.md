@@ -12,4 +12,4 @@ A leitura pela linha de comando também varia conforme a pesquisa. Consulte a do
 
 Disponibilizamos uma skill para facilitar o uso do pacote:
 
-[SKILL.MD](https://github.com/user-attachments/files/35357893/SKILL.MD)
+[SKILL.MD](https://github.com/datazoompuc/datazoom_social_Stata/wiki/SKILL.MD)
