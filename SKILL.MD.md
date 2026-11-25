@@ -1,8 +1,3 @@
----
-name: datazoom-cli
-description: Orienta a leitura das pesquisas do Data Zoom pela linha de comando no Stata, consultando o arquivo de ajuda da pesquisa para conferir as macros necessárias.
----
-
 # Leitura das pesquisas do Data Zoom pela linha de comando no Stata
 
 ## Orientações para assistentes de IA
